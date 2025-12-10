@@ -1,0 +1,17 @@
+// Build outputs
+/build/
+/build-clang/
+
+// Editor/project files
+/.vscode/
+
+// Binaries
+*.exe
+*.obj
+*.pdb
+*.dll
+*.DS_Store
+
+// Local data/artifacts (not for repo)
+NNUE/
+log.txt
